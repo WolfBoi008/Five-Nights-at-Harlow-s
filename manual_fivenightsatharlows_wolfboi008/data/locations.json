@@ -1,0 +1,326 @@
+[
+  {
+    "name": "Week 1 - Night 1",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Nights"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Week 1 - Night 2",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 1):1|"
+  },
+  {
+    "name": "Week 1 - Night 3",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 1):2|"
+  },
+  {
+    "name": "Week 1 - Night 4",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 1):3|"
+  },
+  {
+    "name": "Week 1 - Night 5",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 1):4|"
+  },
+  {
+    "name": "Beat Week 1 Night 5",
+    "region": "Week 1",
+    "category": [
+      "Goal"
+    ],
+    "requires": "|Progressive Night (Week 1):4|",
+    "victory": true
+  },
+  {
+    "name": "Week 1 - Night 6",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 1):5|"
+  },
+  {
+    "name": "Beat Week 1 Night 6",
+    "region": "Week 1",
+    "category": [
+      "Goal"
+    ],
+    "requires": "|Progressive Night (Week 1):5|",
+    "victory": true
+  },
+  {
+    "name": "Week 1 - Nightmare",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 1):6|"
+  },
+  {
+    "name": "Beat Week 1 Nightmare",
+    "region": "Week 1",
+    "category": [
+      "Goal"
+    ],
+    "requires": "|Progressive Night (Week 1):6|",
+    "victory": true
+  },
+  {
+    "name": "Week 2 - Night 1",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Nights"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Week 2 - Night 2",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 2):1|"
+  },
+  {
+    "name": "Week 2 - Night 3",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 2):2|"
+  },
+  {
+    "name": "Week 2 - Night 4",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 2):3|"
+  },
+  {
+    "name": "Week 2 - Night 5",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 2):4|"
+  },
+  {
+    "name": "Beat Week 2 Night 5",
+    "region": "Week 2",
+    "category": [
+      "Goal"
+    ],
+    "requires": "|Progressive Night (Week 2):4|",
+    "victory": true
+  },
+  {
+    "name": "Week 2 - Night 6",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 2):5|"
+  },
+  {
+    "name": "Beat Week 2 Night 6",
+    "region": "Week 2",
+    "category": [
+      "Goal"
+    ],
+    "requires": "|Progressive Night (Week 2):5|",
+    "victory": true
+  },
+  {
+    "name": "Week 2 - Nightmare",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Nights"
+    ],
+    "requires": "|Progressive Night (Week 2):6|"
+  },
+  {
+    "name": "Beat Week 2 Nightmare",
+    "region": "Week 2",
+    "category": [
+      "Goal"
+    ],
+    "requires": "|Progressive Night (Week 2):6|",
+    "victory": true
+  },
+  {
+    "name": "Beat a Night with Harlow Active",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Enemy-Specific"
+    ],
+    "requires": "|Progressive Night (Week 1):1| OR |Week 2 Access|"
+  },
+  {
+    "name": "Beat a Night with Asriel Active",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Enemy-Specific"
+    ],
+    "requires": "|Progressive Night (Week 1):1| OR |Week 2 Access|"
+  },
+  {
+    "name": "Beat a Night with Sans Active",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Enemy-Specific"
+    ],
+    "requires": "|Progressive Night (Week 1):1| OR |Week 2 Access|"
+  },
+  {
+    "name": "Beat a Night with Chara Active",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Enemy-Specific"
+    ],
+    "requires": "|Progressive Night (Week 1):2| OR |Week 2 Access|"
+  },
+  {
+    "name": "Beat a Night with Jevil Active",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Enemy-Specific"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Beat a Night with Spamton Active",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Enemy-Specific"
+    ],
+    "requires": "|Progressive Night (Week 2):1|"
+  },
+  {
+    "name": "Beat a Night with Gasterbot Active",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Enemy-Specific"
+    ],
+    "requires": "|Progressive Night (Week 2):2|"
+  },
+  {
+    "name": "Beat a Night with Freddy Active",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Enemy-Specific"
+    ],
+    "requires": "|Progressive Night (Week 2):3|"
+  },
+  {
+    "name": "Harlow Jumpscare",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Jumpscares"
+    ],
+    "requires": "|Progressive Night (Week 1):1| OR |Week 2 Access|"
+  },
+  {
+    "name": "Asriel Jumpscare",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Jumpscares"
+    ],
+    "requires": "|Progressive Night (Week 1):1| OR |Week 2 Access|"
+  },
+  {
+    "name": "Sans Jumpscare",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Jumpscares"
+    ],
+    "requires": "|Progressive Night (Week 1):1| OR |Week 2 Access|"
+  },
+  {
+    "name": "Chara Jumpscare",
+    "region": "Week 1",
+    "category": [
+      "Week 1",
+      "Jumpscares"
+    ],
+    "requires": "|Progressive Night (Week 1):2| OR |Week 2 Access|"
+  },
+  {
+    "name": "Jevil Jumpscare",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Jumpscares"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Spamton Jumpscare",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Jumpscares"
+    ],
+    "requires": "|Progressive Night (Week 2):1|"
+  },
+  {
+    "name": "Gasterbot Jumpscare",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Jumpscares"
+    ],
+    "requires": "|Progressive Night (Week 2):2|"
+  },
+  {
+    "name": "Freddy Jumpscare",
+    "region": "Week 2",
+    "category": [
+      "Week 2",
+      "Jumpscares"
+    ],
+    "requires": "|Progressive Night (Week 2):3|"
+  }
+]

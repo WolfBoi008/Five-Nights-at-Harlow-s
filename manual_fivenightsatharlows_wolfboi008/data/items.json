@@ -1,0 +1,74 @@
+[
+  {
+    "count": "6",
+    "name": "Progressive Night (Week 1)",
+    "category": [
+      "Nights"
+    ],
+    "progression": true
+  },
+  {
+    "count": "6",
+    "name": "Progressive Night (Week 2)",
+    "category": [
+      "Nights"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Week 2 Access",
+    "category": [
+      "Access"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "+1% Power",
+    "category": [
+      "Filler"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Monster Soul",
+    "category": [
+      "Filler"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Fake Human Soul",
+    "category": [
+      "Filler"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Determination",
+    "category": [
+      "Filler"
+    ],
+    "filler": true
+  },
+  {
+    "count": 0,
+    "name": "Close Doors for 10 Seconds",
+    "category": [
+      "Traps"
+    ],
+    "trap": true
+  },
+  {
+    "count": 0,
+    "name": "Open Doors for 10 Seconds",
+    "category": [
+      "Traps"
+    ],
+    "trap": true
+  }
+]

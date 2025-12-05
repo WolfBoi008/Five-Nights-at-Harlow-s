@@ -1,0 +1,12 @@
+{
+    "Week 1": {
+        "hidden": true
+    },
+    "Week 2": {
+        "yaml_option": ["week_2"],
+        "hidden": true
+    },
+    "Jumpscares": {
+        "yaml_option": ["jumpscaresanity"]
+    }
+}

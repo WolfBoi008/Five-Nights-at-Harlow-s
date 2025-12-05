@@ -1,0 +1,10 @@
+{
+  "Week 1": {
+    "connects_to": [],
+    "requires": []
+  },
+  "Week 2": {
+    "connects_to": [],
+    "requires": "|Week 2 Access|"
+  }
+}
