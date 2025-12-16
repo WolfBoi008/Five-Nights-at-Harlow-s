@@ -41,7 +41,7 @@ def hook_get_filler_item_name(world: World, multiworld: MultiWorld, player: int)
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
 def before_create_regions(world: World, multiworld: MultiWorld, player: int):
     goal_name = world.victory_names[world.options.goal]
-    if goal_name == "Beat Week 2 Night 5" or "Beat Week 2 Night 6" or "Beat Week 2 Nightmare":
+    if goal_name == "Beat Week 2 Night 5" or goal_name == "Beat Week 2 Night 6" or goal_name == "Beat Week 2 Nightmare":
         if world.options.week_2.value == False:
             raise OptionError(f"{world.player_name} has a Week 2 Goal with Week 2 Items and Checks disabled. Please either pick a Week 1 Goal or enable Week 2 Items and Checks.")
     pass
